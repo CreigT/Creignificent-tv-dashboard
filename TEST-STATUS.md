@@ -1,0 +1,2 @@
+PASS: JavaScript syntax (Node); unique static HTML IDs and referenced DOM IDs; TizenBrew package JSON and entry path; native XML parsing and entry path.
+BLOCKED: browser smoke tests (Chromium executable missing in build environment). Playwright test suite included for local execution. No physical TV tests were performed. Weather, media picker, native app permissions and capture setup must be verified on the TV. Source/build candidate only, not a signed or deployed package.
